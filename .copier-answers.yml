@@ -1,0 +1,24 @@
+# Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
+_commit: v0.3.0
+_src_path: gh:influenzanet/participant-webapp-template
+app_title: Infectieradar
+date_locales:
+-   code: nl-be
+    dateFns: nl
+    format: dd/MM/yyyy
+-   code: fr-be
+    dateFns: fr
+    format: dd/MM/yyyy
+-   code: de-be
+    dateFns: de
+    format: dd/MM/yyyy
+description: Een onderzoek in de strijd tegen epidemieën
+dev_path_proxies: {}
+dev_proxy_target: https://infectieradarbe.staging.influenzanet.info
+dev_ws_proxy_paths: []
+docker_image: infectieradarbe/participant-webapp
+extra_dependencies: {}
+favicon: /assets/static/images/favicon/favicon.ico
+head_extra: ''
+html_lang: nl-be
+package_name: infectieradar.be
